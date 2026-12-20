@@ -1,6 +1,6 @@
 # Taskara — Papan Tugas Kuliah
 \
-\*\*Taskara\*\* adalah aplikasi mobile sederhana yang dirancang untuk membantu mahasiswa mengatur dan memantau tugas kuliah agar lebih terorganisir. Aplikasi ini menggunakan konsep \*\*Kanban Board\*\*, sehingga pengguna dapat melihat tugas berdasarkan progres pengerjaannya, mulai dari belum dikerjakan, sedang dikerjakan, hingga selesai.\
+Taskara adalah aplikasi mobile sederhana yang dirancang untuk membantu mahasiswa mengatur dan memantau tugas kuliah agar lebih terorganisir. Aplikasi ini menggunakan konsep Kanban Board, sehingga pengguna dapat melihat tugas berdasarkan progres pengerjaannya, mulai dari belum dikerjakan, sedang dikerjakan, hingga selesai.\
 \
 Tidak hanya sebagai tempat mencatat tugas, Taskara juga memiliki fitur prioritas otomatis yang membantu mahasiswa menentukan tugas mana yang sebaiknya dikerjakan terlebih dahulu berdasarkan bobot dan deadline.\
 \
@@ -26,9 +26,9 @@ Pengguna juga dapat mengubah maupun menghapus tugas yang sudah dibuat.\
 \### 3. Kanban Board\
 Taskara memiliki papan tugas dengan tiga kolom utama:\
 \
-\- \*\*Belum:\*\* Tugas yang belum mulai dikerjakan.\
-\- \*\*Dikerjakan:\*\* Tugas yang sedang dalam proses pengerjaan.\
-\- \*\*Selesai:\*\* Tugas yang sudah berhasil diselesaikan.\
+\- Belum: Tugas yang belum mulai dikerjakan.\
+\- Dikerjakan: Tugas yang sedang dalam proses pengerjaan.\
+\- Selesai: Tugas yang sudah berhasil diselesaikan.\
 \
 Pengguna dapat memindahkan tugas dari satu kolom ke kolom lainnya sesuai perkembangan pengerjaan.\
 \
@@ -51,7 +51,7 @@ Salah satu fitur yang menjadi keunggulan Taskara adalah perhitungan prioritas tu
 \
 Perhitungan menggunakan rumus:\
 \
-\*\*Skor Prioritas = Bobot Tugas / Sisa Hari Menuju Deadline\*\*\
+Skor Prioritas = Bobot Tugas / Sisa Hari Menuju Deadline
 \
 Hasil perhitungan ditampilkan dengan dua angka di belakang koma.\
 \
@@ -72,7 +72,7 @@ Hasil perhitungan ditampilkan dengan dua angka di belakang koma.\
 \| Bobot 3, deadline hari ini | 3 / 1 | 3,00 |\
 \| Bobot 1, deadline sudah lewat | Status Terlambat | Paling atas |\
 \
-\*\*Catatan:\*\* Jika terdapat beberapa tugas yang sama-sama Terlambat, Taskara menggunakan asumsi bahwa tugas dengan deadline paling lama terlewati akan ditampilkan lebih dahulu.\
+Catatan: Jika terdapat beberapa tugas yang sama-sama Terlambat, Taskara menggunakan asumsi bahwa tugas dengan deadline paling lama terlewati akan ditampilkan lebih dahulu.\
 \
 \---\
 \
@@ -80,22 +80,22 @@ Hasil perhitungan ditampilkan dengan dua angka di belakang koma.\
 \
 Secara umum, penggunaan Taskara cukup sederhana. Berikut alur yang dapat diikuti:\
 \
-1\. \*\*Tambahkan Mata Kuliah\*\*  \
+1\. Tambahkan Mata Kuliah
 &#x20;  Masukkan daftar mata kuliah yang sedang diikuti agar tugas dapat dikelompokkan dengan baik.\
 \
-2\. \*\*Buat Tugas Baru\*\*  \
+2\. Buat Tugas Baru
 &#x20;  Masukkan judul tugas, pilih mata kuliah, tentukan deadline, isi bobot tugas, dan tambahkan deskripsi jika diperlukan.\
 \
-3\. \*\*Kelola Tugas di Papan Kanban\*\*  \
+3\. Kelola Tugas di Papan Kanban
 &#x20;  Tugas yang baru dibuat akan masuk ke kolom Belum. Ketika mulai dikerjakan, pindahkan ke kolom Dikerjakan.\
 \
-4\. \*\*Pantau Daftar Prioritas\*\*  \
+4\. Pantau Daftar Prioritas
 &#x20;  Buka halaman Prioritas untuk melihat tugas yang perlu diselesaikan terlebih dahulu berdasarkan perhitungan otomatis.\
 \
-5\. \*\*Selesaikan Tugas\*\*  \
+5\. Selesaikan Tugas
 &#x20;  Setelah tugas selesai, pindahkan ke kolom Selesai. Tugas tersebut tidak akan muncul lagi dalam daftar prioritas.\
 \
-6\. \*\*Gunakan Filter Mata Kuliah\*\*  \
+6\. Gunakan Filter Mata Kuliah
 &#x20;  Jika memiliki banyak tugas, gunakan filter untuk menampilkan tugas dari mata kuliah tertentu.\
 \
 \---\
@@ -166,7 +166,7 @@ lib/\
 └── main.dart\
 \`\`\`\
 \
-\*\*Penjelasan singkat:\*\*\
+Penjelasan singkat:
 \
 \- \`models/\` – Menyimpan struktur data mata kuliah, tugas, dan status Kanban.\
 \- \`services/\` – Mengatur database SQLite dan perhitungan prioritas.\
@@ -297,7 +297,7 @@ Taskara dibuat sebagai project aplikasi mobile menggunakan Flutter untuk memenuh
 \
 Melalui Taskara, pengelolaan tugas diharapkan menjadi lebih mudah, terarah, dan terorganisir.\
 \
-\*\*Taskara – Organize Your Tasks, Prioritize Your Future.\*\*\
+Taskara – Organize Your Tasks, Prioritize Your Future.
 
 ## Cara menjalankan
 
