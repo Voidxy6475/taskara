@@ -364,3 +364,10 @@ Contoh uji di soal sudah dicocokkan secara manual terhadap rumus ini (bobot
   (cascade) — ini asumsi saya karena soal tidak menyebutkan perilaku ini.
 - Drag & drop (bonus) pakai `LongPressDraggable` + `DragTarget` bawaan
   Flutter, tanpa paket tambahan — tekan-tahan kartu lalu geser ke kolom lain.
+  
+## Gambar Aplikasi Yang Telah Terinstall
+<img width="612" height="1360" alt="image" src="https://github.com/user-attachments/assets/e157622b-a9e0-4c48-8ded-7c47ef140632" />
+<img width="612" height="1360" alt="image" src="https://github.com/user-attachments/assets/1a16fb4b-e02a-44c8-a31d-4f1dc50775b0" />
+<img width="1224" height="2720" alt="image" src="https://github.com/user-attachments/assets/a83f7594-72a4-4bdd-916c-bf47da957ae3" />
+<img width="612" height="1360" alt="image" src="https://github.com/user-attachments/assets/f558127b-4469-420e-b1e5-fe002bb167b3" />
+<img width="612" height="1360" alt="image" src="https://github.com/user-attachments/assets/3f73130a-0242-4e23-84a6-41b274c2fba2" />
